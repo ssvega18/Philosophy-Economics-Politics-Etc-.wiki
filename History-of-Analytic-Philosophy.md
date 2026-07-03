@@ -27,7 +27,6 @@ P.S. I will be injecting my own commentary as I am giving notes for each chapter
 
 ### Empiricism, Mathematics, and Symbolic Logic
 
-> [!NOTE]
-> Testing this note.
+> [!NOTE] Testing this note.
 
 
