@@ -26,6 +26,6 @@ P.S. I will be injecting my own commentary as I am giving notes for each chapter
 > The question which Kant put at the beginning of his philosophy, namely 'How are pure mathematics possible' is an interesting and difficult one, to which every philosophy which is not purely skeptical must find some answer. (Russell 1959)
 
 ### Empiricism, Mathematics, and Symbolic Logic
-- hello testing testing 
+- 
 
 
