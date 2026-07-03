@@ -14,7 +14,18 @@ P.S. I will be injecting my own commentary as I am giving notes for each chapter
 - But how do we define it? Perhaps we can say that analytic philosophy refers instead to the _methods_ of said tradition as opposed to its explicit doctrines
 - on a cultural level, analytic philosophy was an expression of **modernism** in philosophy
 - Modernism: a loose movement in visual art, literature, and music; began in the 19th century but gained cultural dominance after World War I (1914-1918)
-1. 
+- Modernism experiments with new forms and is characterized by a rejection of past traditions
 
+> The basic elements of modernism - rejection of past traditions, experimentation with new methods and forms; fascination with and anxiety about technology and use of new technical methods; focusing on method, surface, expression, and language - all characterize analytic philosophy
+
+- the evolution of analytic philosophy showcases disagreement over style (e.g. the formalists vs expressionists and Mondrian vs van Gogh)
+- Point of contact with **Continental Philosophy** (Sartre, Heidegger, Camus, Kierkegaard were all exemplars of modernism) 
+
+# Russell and Moore
+
+> The question which Kant put at the beginning of his philosophy, namely 'How are pure mathematics possible' is an interesting and difficult one, to which every philosophy which is not purely skeptical must find some answer. (Russell 1959)
+
+### Empiricism, Mathematics, and Symbolic Logic
+- hello testing testing 
 
 
