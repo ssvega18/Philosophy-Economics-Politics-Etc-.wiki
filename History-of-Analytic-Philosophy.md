@@ -6,3 +6,15 @@ Anyways, let get into it.
 
 P.S. I will be injecting my own commentary as I am giving notes for each chapter, that way this isn't just some dry exposition of the book's contents.
 
+###  What is Analytic Philosophy?
+
+- Analytic philosophy developed out of the British tradition of **Empiricism** and developments in the **natural sciences**
+- the main catalyst were the revolutionary advancements in logic, set theory, and the foundations of mathematics (late 19th-early 20th century)
+- These philosophers got their inspiration, ideas, problems, methods from British empiricism, formal logic, mathematics, and natural science
+- But how do we define it? Perhaps we can say that analytic philosophy refers instead to the _methods_ of said tradition as opposed to its explicit doctrines
+- on a cultural level, analytic philosophy was an expression of **modernism** in philosophy
+- Modernism: a loose movement in visual art, literature, and music; began in the 19th century but gained cultural dominance after World War I (1914-1918)
+1. 
+
+
+
