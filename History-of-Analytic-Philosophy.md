@@ -27,5 +27,7 @@ P.S. I will be injecting my own commentary as I am giving notes for each chapter
 
 ### Empiricism, Mathematics, and Symbolic Logic
 - 
+> [!NOTE]
+> This is a helpful note that highlights important information.
 
 
