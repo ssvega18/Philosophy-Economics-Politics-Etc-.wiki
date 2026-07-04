@@ -46,6 +46,12 @@
 - a philosophical system purports to be a grand representation but is instead the "revelation of how intensely odd the personal flavor of some fellow creature is" 
 
 # Lecture II - What Pragmatism Means
+- In metaphysics we are inevitably beset with interminable metaphysical disputes (e.g. is the world one or many? material or spiritual?) 
+- via the pragmatic method we ask ourselves "what practical difference would either thesis consist in?". If the dispute is truly that serious then we ought to show what is at stake in our practical reality 
+- In "How to Make Our Ideas Clear" C.S. Peirce shows that what an idea consists in is its "conduct" 
+- we only need to consider for example what sensations appear from it, what reactions we must anticipate, and whatever other effects are the relevant content of said idea
+- so many disputes for james dissipate once you press this maxim 
 
-
+> [!NOTE]
+> I'm already seeing affinities with Hegel's presuppositionless philosophy. Namely what Hegel is criticizing is a sole focus on what he calls "the Understanding" since it isolates moments from the dynamic process that is reality, and hence prevents a more holistic understanding, a more process driven understanding of its dynamics. This explains his insistence on the "Concrete Notion", an idea as it is embodied in reality in all its complexity. We also see James' attitude reflected with Brandom's conception of concepts, conceptual activity being a species of know-how and praxis (a concept being what implications or activity it licenses or prescribes, competency with said concept being the mastery of this activity which furnishes the content of the concept). All of this ironic considering Hegel is hegel, and Brandom is an analytic Hegelian, and James was certainly reacting to a specific breed of Hegelianism at this time
 
