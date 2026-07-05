@@ -55,3 +55,32 @@
 > [!NOTE]
 > I'm already seeing affinities with Hegel's presuppositionless philosophy. Namely what Hegel is criticizing is a sole focus on what he calls "the Understanding" since it isolates moments from the dynamic process that is reality, and hence prevents a more holistic understanding, a more process driven understanding of its dynamics. This explains his insistence on the "Concrete Notion", an idea as it is embodied in reality in all its complexity. We also see James' attitude reflected with Brandom's conception of concepts, conceptual activity being a species of know-how and praxis (a concept being what implications or activity it licenses or prescribes, competency with said concept being the mastery of this activity which furnishes the content of the concept). All of this ironic considering Hegel is hegel, and Brandom is an analytic Hegelian, and James was certainly reacting to a specific breed of Hegelianism at this time
 
+- Not a new method: Socrates, Aristotle, Locke, Berkeley, Hume all used it
+- method is empiricist in attitude, but a more radical invocation of the empiricist spirit 
+- here the pragmatist rejects verbal solutions, bad a priori reasons, fixed principles, finality, pretenses of absoluteness, and towards possibilities, facts, towards action, and power
+- the opposite attitude is that when you have Reason or the Absolute you can rest
+- James sees that with this method when we see a concept at work in "the stream of experience" we instead create a program for more work and as an intervention in terms of how existing realities can be changed 
+- "theories thus become instruments, not answers to enigmas in which we can rest"
+- this method harmonizes with ancient philosophic approaches
+- requires a shift in attitude away from first things, principles, categories, faux necessities, towards fruits, consequences facts
+- an idea that can link up with other parts of our experience, simplifying, saving labor, securely is true for these reasons, true instrumentally 
+> [!Note]
+> so it sounds like James is saying if a belief can materialize as any benefit for whatever reason, we can just accept it prima facie on grounds of a general sense of usefulness to us. And secondly, the pragmatic method is as much a method as it is an attitude towards certain tendencies or behaviors within philosophizing.
+- Dewey, Schiller, James taking explicit inspiration from the sciences, namely geology, biology, philology, etc
+- this process of revision is parked generally through a sense of disharmony that we experience through further experiences
+- a new idea that mediates between this novelty that is causing stress to our "ancient" system of ideas is the true one
+- it can incorporate this novelty without doing violence to our prior sedimented beliefs and alleviate the tension
+- new ideas min/max, they reduce the jolt of novelty and preserves the maximum of continuity
+- James notes a level of relativity as whether this or that belief resolves satisfactorily between the new and the old is a matter of personal, individual taste
+- "the reasons why we call things true is the reason why they are true"
+> [!Note]
+> in other words, James isn't limiting true to correspondence. He's giving us wide deference in the sense of, for whatever practical purpose this belief serves, for whatever gamut of personal reasons, that just is what it means for that belief to be true. Now, the obvious perniciousness is the relativity here, the lack of rigor in acquiring new beliefs
+- pragmatism is both method and a theory for truth 
+- importantly pragmatism has no bias towards materialism nor against theology, the requirement is just showing what the belief is doing for you in experience, what this concept means in your stream of experience
+- if theological ideas prove to have value in experience, then they are true, and to what degree depends on their relations to other ideas
+>[!Note]
+> to reckon with my comment before, James isn't taking beliefs to be anything other than having a functional nature, not a representational one. So one must regard beliefs in a deflationary matter before they get the benefits of pluralism
+- 
+
+
+
