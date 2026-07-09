@@ -80,6 +80,17 @@
 - if theological ideas prove to have value in experience, then they are true, and to what degree depends on their relations to other ideas
 >[!Note]
 > to reckon with my comment before, James isn't taking beliefs to be anything other than having a functional nature, not a representational one. So one must regard beliefs in a deflationary matter before they get the benefits of pluralism
+- beliefs are helpful in life's struggles and if they indeed do then we should believe them
+- Pragmatism will take anything, mysticism especially if it provides practical consequences
+
+# Lecture III - Some Metaphysical Problems Pragmatically Considered
+- Berkeley was secretly a defender of common sense; where the Scholastics would have it that substance is an essence hidden behind experience, Berkeley thought substance just was its empirical effects: color, sensation, figure, hardness etc. 
+
+James already giving off proto-logical positivist vibes. And simultaneously, he is not giving off an anti-realist posture, nor intends to. It's almost as if he's trying to return us to a sort of common sense.
+
+- Materialism vs theism, what is the difference pragmatically?
+- Whether materialism or theism or what have you, we still experience all the delights of the world. Calling the cause matter does not detract from the magnificence of experience or does it augment it to assign that causal role to God; so it appears as a verbal dispute
+- Now there's the question of "prospect": both theses are retroactively indifferent but what does it mean going forward to believe materialism or theism? This is where the difference obtains
 - 
 
 
